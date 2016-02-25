@@ -1,5 +1,3 @@
-# Referance
-
 `.RecreateFileDatabase()` -> Wipes the database file and writes it again
 
 `.updatePreferancesFromFile()` -> Checks for new preferences added to the database file and adds them to the database in memory
